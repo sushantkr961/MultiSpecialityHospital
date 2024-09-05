@@ -1,6 +1,7 @@
 import { Inter } from "next/font/google";
 import Navbar from "@/components/admin/Navbar";
 import Sidebar from "@/components/admin/Sidebar";
+import Breadcrumb from "@/components/admin/Breadcrumb";
 
 const inter = Inter({ subsets: ["latin"] });
 

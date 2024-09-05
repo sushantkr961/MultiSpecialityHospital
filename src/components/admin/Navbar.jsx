@@ -15,7 +15,7 @@ function Navbar() {
   }, [darkMode]);
 
   return (
-    <nav className="relative bg-white shadow dark:bg-gray-800 border-b dark:border-gray-700">
+    <nav className="relative bg-white dark:bg-gray-800 border-b dark:border-gray-700">
       <div className="container px-6 py-3 mx-auto md:flex">
         <div className="flex items-center justify-between">
           <div className="flex lg:hidden">
