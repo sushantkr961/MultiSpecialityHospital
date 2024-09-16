@@ -1,0 +1,111 @@
+import AttendanceTable from "@/components/AttendanceTable";
+
+export default function AttendancePage() {
+  const employees = [
+    {
+      name: "Andrea Lalema",
+      attendance: [
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "present",
+      ],
+    },
+    {
+      name: "Smith Bruklin",
+      attendance: [
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "absent",
+        "present",
+      ],
+    },
+    {
+      name: "Galaviz Lalema",
+      attendance: [
+        "absent",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "present",
+      ],
+    },
+    {
+      name: "Mark Hay Smith",
+      attendance: [
+        "present",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+      ],
+    },
+    {
+      name: "Cristina Groves",
+      attendance: [
+        "absent",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "present",
+        "absent",
+        "present",
+      ],
+    },
+  ];
+  return (
+    <div>
+      <AttendanceTable employees={employees} />
+    </div>
+  );
+}

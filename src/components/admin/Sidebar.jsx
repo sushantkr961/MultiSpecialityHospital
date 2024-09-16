@@ -1,16 +1,17 @@
 "use client";
+import Link from "next/link";
 import React from "react";
 
 function Sidebar() {
   return (
     <aside className="flex flex-col w-64 h-screen px-4 py-8 overflow-y-auto bg-white border-r rtl:border-r-0 rtl:border-l dark:bg-gray-800 dark:border-gray-700">
-      <a href="#" className="mx-auto">
+      <Link href="/admin" className="mx-auto">
         <img
           className="w-auto h-6 sm:h-7"
           src="https://merakiui.com/images/full-logo.svg"
           alt="Logo"
         />
-      </a>
+      </Link>
 
       <div className="flex flex-col items-center mt-6 -mx-2">
         <img
@@ -31,12 +32,12 @@ function Sidebar() {
           <div className="px-4 py-6">
             <ul className="mt-1 space-y-1">
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/admin"
                   className="block rounded-lg bg-gray-100 px-4 py-2 text-sm font-medium text-gray-700"
                 >
                   Dashboard
-                </a>
+                </Link>
               </li>
 
               <li>
@@ -62,38 +63,38 @@ function Sidebar() {
 
                   <ul className="mt-2 space-y-1 px-4">
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/doctors"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Doctor List
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/doctors/add-doctor"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Add Doctor
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/doctors/edit-doctor"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Edit Doctor
-                      </a>
+                      </Link>
                     </li>
-                    <li>
-                      <a
-                        href="#"
+                    {/* <li>
+                      <Link
+                        href="/admin/doctors/profile"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Doctor Profile
-                      </a>
-                    </li>
+                      </Link>
+                    </li> */}
                   </ul>
                 </details>
               </li>
@@ -121,38 +122,38 @@ function Sidebar() {
 
                   <ul className="mt-2 space-y-1 px-4">
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/patients"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Patients List
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/patients/add-patient"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Add Patients
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/patients/edit-patient"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Edit Patients
-                      </a>
+                      </Link>
                     </li>
-                    <li>
-                      <a
-                        href="#"
+                    {/* <li>
+                      <Link
+                        href="/admin/patients/profile"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Patients Profile
-                      </a>
-                    </li>
+                      </Link>
+                    </li> */}
                   </ul>
                 </details>
               </li>
@@ -180,56 +181,56 @@ function Sidebar() {
 
                   <ul className="mt-2 space-y-1 px-4">
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Staff List
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Add Staff
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Staff Profile
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Leaves
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Holidays
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
-                        href="#"
+                      <Link
+                        href="/admin/attendance"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Attendance
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </details>
@@ -258,50 +259,50 @@ function Sidebar() {
 
                   <ul className="mt-2 space-y-1 px-4">
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Campings List
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Add Campings
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
-                      <a
+                      <Link
                         href="#"
                         className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                       >
                         Edit Campings
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </details>
               </li>
 
               {/* <li>
-                <a
+                <Link
                   href="#"
                   className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                 >
                   Billing
-                </a>
+                </Link>
               </li> */}
 
               <li>
-                <a
+                <Link
                   href="#"
                   className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
                 >
                   Logout
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
